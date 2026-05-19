@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+ENV/
+env/
+.env
+.venv
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+*.db
+*.sqlite3
+
+# Node modules / builds
+node_modules/
+dist/
+.next/
+out/
+build/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Scratch and temp files
+scratch/
