@@ -21,9 +21,13 @@ dist/
 .next/
 out/
 build/
+frontend/test-results/
+frontend/tsconfig.tsbuildinfo
 
 # OS metadata
 .DS_Store
+._*
+.__*
 Thumbs.db
 
 # Scratch and temp files
